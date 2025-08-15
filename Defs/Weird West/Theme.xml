@@ -1,0 +1,30 @@
+<Defs>
+    <MusicExpanded.ThemeDef>
+        <defName>ME_WeirdWest</defName>
+        <label>Music Expanded: Weird West</label>
+		<iconPath>UI/Icons/Weird West</iconPath>
+        <description>Contains Tracks from the pinnacle of the Weird West genre, the RPG Weird West. Where the Great Old Ones, Cannibals, Pig People, and the Irish hordes vie for control of the West, much like the Great Old Ones, Cannibals, Pig People, and the Irish Hordes vie for control of your Rimworld.</description>
+		<tracks>			
+			<li>ME_WeirdWest_Filthy_Dirty_Pig</li>
+			<li>ME_WeirdWest_Ambushed</li>
+			<li>ME_WeirdWest_Assassins</li>
+			<li>ME_WeirdWest_Branding_Ceremony</li>
+			<li>ME_WeirdWest_Caged_Ones</li>
+			<li>ME_WeirdWest_Coyotte_Callin</li>
+			<li>ME_WeirdWest_Dont_Kill</li>
+			<li>ME_WeirdWest_Bloodmoon_Temple</li>
+			<li>ME_WeirdWest_Here_Come_The_Ridgebacks</li>
+			<li>ME_WeirdWest_The_Siren</li>
+			<li>ME_WeirdWest_Leilas_Ballad</li>
+			<li>ME_WeirdWest_Olvidados_Ballad</li>
+			<li>ME_WeirdWest_Overdrive_Weird_Mix</li>
+			<li>ME_WeirdWest_The_Heathen</li>
+			<li>ME_WeirdWest_The_Lantern_Room</li>
+			<li>ME_WeirdWest_The_Screaming_Wraith</li>
+			<li>ME_WeirdWest_Isolation</li>
+			
+			<li>ME_WeirdWest_Ghost_Voices</li>
+			<li>ME_WeirdWest_Isolation_Reprise</li>			
+		</tracks>
+    </MusicExpanded.ThemeDef>
+</Defs>

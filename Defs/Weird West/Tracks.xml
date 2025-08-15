@@ -1,0 +1,100 @@
+<Defs>
+	<MusicExpanded.TrackDef>
+		<label>Weird West- Isolation</label>
+		<defName>ME_WeirdWest_Isolation</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- Isolation</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Weird West- A Dirty Filthy Pig</label>
+		<defName>ME_WeirdWest_Filthy_Dirty_Pig</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- A Dirty Filthy Pig</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Weird West- Ambushed</label>
+		<defName>ME_WeirdWest_Ambushed</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- Ambushed</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Weird West- Assassins</label>
+		<defName>ME_WeirdWest_Assassins</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- Assassins</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Weird West- Branding Ceremony</label>
+		<defName>ME_WeirdWest_Branding_Ceremony</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- Branding Ceremony</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Weird West- Caged Ones</label>
+		<defName>ME_WeirdWest_Caged_Ones</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- Caged Ones</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Weird West- Coyotee's Callin</label>
+		<defName>ME_WeirdWest_Coyotte_Callin</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- Coyotee's Callin</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Weird West- Don't Kill</label>
+		<defName>ME_WeirdWest_Dont_Kill</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- Don't Kill</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Weird West- Enter the Bloodmoon Temple</label>
+		<defName>ME_WeirdWest_Bloodmoon_Temple</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- Enter the Bloodmoon Temple</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Weird West- Here Come the Ridgebacks</label>
+		<defName>ME_WeirdWest_Here_Come_The_Ridgebacks</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- Here Come the Ridgebacks</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Weird West- I Saw The Siren</label>
+		<defName>ME_WeirdWest_The_Siren</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- I Saw The Siren</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Weird West- Leila's Ballad</label>
+		<defName>ME_WeirdWest_Leilas_Ballad</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- Leila's Ballad</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Weird West- Olvidado's Lullaby</label>
+		<defName>ME_WeirdWest_Olvidados_Ballad</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- Olvidado's Lullaby</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Weird West- Overdrive Weird Mix</label>
+		<defName>ME_WeirdWest_Overdrive_Weird_Mix</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- Overdrive Weird Mix</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Weird West- The Heathen</label>
+		<defName>ME_WeirdWest_The_Heathen</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- The Heathen</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Weird West- The Lantern Room</label>
+		<defName>ME_WeirdWest_The_Lantern_Room</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- The Lantern Room</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Weird West- The Screaming Wraith</label>
+		<defName>ME_WeirdWest_The_Screaming_Wraith</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- The Screaming Wraith</clipPath>
+	</MusicExpanded.TrackDef>	
+
+	<MusicExpanded.TrackDef>
+		<label>Weird West- Ghost Voices</label>
+		<defName>ME_WeirdWest_Ghost_Voices</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- Ghost Voices</clipPath>
+        <cue>MainMenu</cue>
+    </MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<label>Weird West- Isolation Reprise</label>
+		<defName>ME_WeirdWest_Isolation_Reprise</defName>
+		<clipPath>MusicExpanded/Weird West/Weird West- Isolation Reprise</clipPath>
+        <cue>Credits</cue>
+    </MusicExpanded.TrackDef>	
+</Defs>
